@@ -7,6 +7,9 @@
   <Project Path="src/HugoDeps/HugoDeps.vcxproj" Id="2009ad88-8b61-4fbb-bb7b-583cf30a0122">
     <BuildDependency Project="deps/HugoUtils/HugoUtils.vcxproj" />
   </Project>
+  <Project Path="src/HugoHMC/HugoHMC.vcxproj" Id="66b9ee34-1380-4ca3-a46b-6dd5e679b69d">
+    <BuildDependency Project="src/HugoDeps/HugoDeps.vcxproj" />
+  </Project>
   <Project Path="src/HugoHSSA/HugoHSSA.vcxproj" Id="0af8d577-3842-420a-8480-c0b2d20bb3b2">
     <BuildDependency Project="src/HugoDeps/HugoDeps.vcxproj" />
   </Project>

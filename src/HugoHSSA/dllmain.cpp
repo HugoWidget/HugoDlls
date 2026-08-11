@@ -23,7 +23,7 @@
 #include "MinHook/MinHook.h"
 #include "WinUtils/WinUtils.h"
 #include "WinUtils/Logger.h"
-#include "HugoUtils/HugoLock.h"
+#include "HugoUtils/HLock.h"
 
 #pragma comment(lib, "libMinHook.x86.lib")
 #pragma comment(lib, "libMinHook.x64.lib")
